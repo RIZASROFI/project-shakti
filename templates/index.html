@@ -1,0 +1,395 @@
+{% extends 'base.html' %}
+
+{% load static %}
+
+{% block title %}Shakti Fanny Pratama Seya - Personal Portfolio{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section id="home" class="hero-section">
+    <div class="hero-overlay"></div>
+    <div class="container h-100">
+        <div class="row align-items-center h-100">
+            <div class="col-lg-6 mb-5 mb-lg-0" data-aos="fade-right" data-aos-duration="1000">
+                <div class="hero-content">
+                    <span class="badge hero-badge mb-3">
+                        <i class="fas fa-certificate me-2"></i>Sports Professional
+                    </span>
+                    <h1 class="hero-title display-3 fw-bold mb-4">
+                        Shakti Fanny<br>
+                        <span class="text-gradient">Pratama Seya</span>
+                    </h1>
+                    <p class="hero-subtitle lead mb-4">
+                        Mahasiswa S1 Pendidikan Jasmani Fakultas Keguruan dan Ilmu Pendidikan Universitas Lampung yang passionate dalam dunia olahraga, kesehatan, dan pengembangan karakter melalui aktivitas fisik.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#about" class="btn btn-primary btn-lg px-5 me-3">
+                            <i class="fas fa-user me-2"></i>Tentang Saya
+                        </a>
+                        <a href="#contact" class="btn btn-outline-light btn-lg px-5">
+                            <i class="fas fa-envelope me-2"></i>Hubungi
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                <div class="hero-image-wrapper">
+                    <div class="hero-image-bg"></div>
+                    <img src="{% static 'images/foto_shakti.jpeg' %}" 
+                         alt="Shakti Fanny Pratama Seya" 
+                         class="hero-image img-fluid">
+                    <div class="floating-card card-1">
+                        <i class="fas fa-trophy text-warning"></i>
+                        <span>Sports Excellence</span>
+                    </div>
+                    <div class="floating-card card-2">
+                        <i class="fas fa-heartbeat text-danger"></i>
+                        <span>Health & Fitness</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="hero-waves">
+        <svg viewBox="0 0 1440 120" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,48C1120,43,1280,53,1360,58.7L1440,64L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z" fill="#ffffff"></path>
+        </svg>
+    </div>
+</section>
+
+<!-- About Me Section -->
+<section id="about" class="section-padding bg-dark-soft">
+    <div class="container">
+        <div class="row justify-content-center mb-5">
+            <div class="col-lg-8 text-center" data-aos="fade-up">
+                <span class="section-subtitle">Pengenalan Diri</span>
+                <h2 class="section-title">Tentang Saya</h2>
+                <div class="section-divider"></div>
+            </div>
+        </div>
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6" data-aos="fade-right" data-aos-duration="800">
+                <div class="about-content">
+                    <div class="about-text">
+                        <p class="lead mb-4">
+                            Saya adalah mahasiswa Pendidikan Jasmani yang memiliki passion besar dalam dunia olahraga dan kesehatan.
+                        </p>
+                        <p class="mb-4">
+                            Dengan latar belakang pendidikan di bidang ini, saya berkomitmen untuk mengembangkan diri dan berkontribusi dalam mempromosikan gaya hidup sehat dan aktif. Saya percaya bahwa olahraga bukan hanya tentang kompetisi, tetapi juga tentang membangun karakter, disiplin, dan kerja sama tim.
+                        </p>
+                        <p class="mb-0">
+                            Melalui pendidikan dan pengalaman saya, saya berusaha untuk menginspirasi orang lain untuk hidup lebih sehat dan aktif, serta mengembangkan potensi terbaik mereka melalui aktivitas fisik.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6" data-aos="fade-left" data-aos-duration="800">
+                <div class="about-stats">
+                    <div class="stat-item" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="stat-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3 class="stat-number">4+</h3>
+                        <p class="stat-label">Tahun Pendidikan</p>
+                    </div>
+                    <div class="stat-item" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="stat-icon">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <h3 class="stat-number">10+</h3>
+                        <p class="stat-label">Program Pelatihan</p>
+                    </div>
+                    <div class="stat-item" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="stat-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3 class="stat-number">50+</h3>
+                        <p class="stat-label">Atlet Terlatih</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Education Section -->
+<section id="education" class="section-padding bg-dark-soft">
+    <div class="container">
+        <div class="row justify-content-center mb-5">
+            <div class="col-lg-8 text-center" data-aos="fade-up">
+                <span class="section-subtitle">Riwayat Akademik</span>
+                <h2 class="section-title">Pendidikan</h2>
+                <div class="section-divider"></div>
+            </div>
+        </div>
+        <div class="row g-4">
+            <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+                <div class="education-card">
+                    <div class="education-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <div class="education-content">
+                        <span class="education-year">2024 - Sekarang</span>
+                        <h4 class="education-title">S1 Pendidikan Jasmani</h4>
+                        <h5 class="education-institution">Fakultas Keguruan dan Ilmu Pendidikan Universitas Lampung</h5>
+                        <p class="education-description">
+                            Program studi yang fokus pada pengembangan kompetensi dalam bidang pendidikan jasmani, olahraga, dan kesehatan dengan pendekatan teoritis dan praktis.
+                        </p>
+                        <div class="education-badge">
+                            <span><i class="fas fa-check-circle me-2"></i>Aktif</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+                <div class="education-card">
+                    <div class="education-icon">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <div class="education-content">
+                        <span class="education-year">2021 - 2024</span>
+                        <h4 class="education-title">SMA Life Skills Kesuma Bangsa</h4>
+                        <h5 class="education-institution">Natar, Kabupaten Lampung Selatan, Provinsi Lampung</h5>
+                        <p class="education-description">
+                            Pendidikan menengah atas dengan fokus pada pengembangan life skills dan olahraga, mengembangkan fondasi kuat dalam akademik dan aktivitas fisik.
+                        </p>
+                        <div class="education-badge completed">
+                            <span><i class="fas fa-graduation-cap me-2"></i>Lulus</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Skills Section -->
+<section id="skills" class="section-padding bg-dark-soft">
+    <div class="container">
+        <div class="row justify-content-center mb-5">
+            <div class="col-lg-8 text-center" data-aos="fade-up">
+                <span class="section-subtitle">Kompetensi</span>
+                <h2 class="section-title">Keahlian</h2>
+                <div class="section-divider"></div>
+            </div>
+        </div>
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-running"></i>
+                    </div>
+                    <h4 class="skill-title">Atletik</h4>
+                    <p class="skill-description">
+                        Pengalaman dalam berbagai cabang olahraga atletik seperti lari, lompat, dan lempar dengan teknik yang terukur.
+                    </p>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Lari</span>
+                        <span class="skill-tag">Lompat</span>
+                        <span class="skill-tag">Lempar</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h4 class="skill-title">Kepelatihan</h4>
+                    <p class="skill-description">
+                        Kemampuan dalam melatih dan mengembangkan potensi atlet muda dengan metode coaching modern.
+                    </p>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Coaching</span>
+                        <span class="skill-tag">Leadership</span>
+                        <span class="skill-tag">Motivasi</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h4 class="skill-title">Kesehatan & Kebugaran</h4>
+                    <p class="skill-description">
+                        Pengetahuan mendalam tentang fisiologi olahraga, nutrisi, dan program kebugaran yang efektif.
+                    </p>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Fisiologi</span>
+                        <span class="skill-tag">Nutrisi</span>
+                        <span class="skill-tag">Fitness</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-basketball-ball"></i>
+                    </div>
+                    <h4 class="skill-title">Olahraga Tim</h4>
+                    <p class="skill-description">
+                        Pengalaman dalam olahraga tim seperti basket, sepak bola, dan voli dengan fokus pada teamwork.
+                    </p>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Basket</span>
+                        <span class="skill-tag">Teamwork</span>
+                        <span class="skill-tag">Strategi</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-clipboard-list"></i>
+                    </div>
+                    <h4 class="skill-title">Event Management</h4>
+                    <p class="skill-description">
+                        Kemampuan dalam merencanakan dan mengelola acara olahraga dari skala kecil hingga besar.
+                    </p>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Planning</span>
+                        <span class="skill-tag">Koordinasi</span>
+                        <span class="skill-tag">Organisasi</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h4 class="skill-title">Pendidikan Olahraga</h4>
+                    <p class="skill-description">
+                        Kompetensi dalam mengajar dan mengedukasi tentang pentingnya aktivitas fisik bagi kesehatan.
+                    </p>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Teaching</span>
+                        <span class="skill-tag">Edukasi</span>
+                        <span class="skill-tag">Metodologi</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Experience Section -->
+<section id="experience" class="section-padding bg-dark-soft">
+    <div class="container">
+        <div class="row justify-content-center mb-5">
+            <div class="col-lg-8 text-center" data-aos="fade-up">
+                <span class="section-subtitle">Perjalanan Karir</span>
+                <h2 class="section-title">Pengalaman</h2>
+                <div class="section-divider"></div>
+            </div>
+        </div>
+        <div class="timeline">
+            <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="timeline-year">2024 - Sekarang</span>
+                    <div class="experience-card">
+                        <div class="experience-header">
+                            <div>
+                                <h4 class="experience-title">Pelatih Futsal</h4>
+                                <h5 class="experience-company">Ekstrakurikuler Futsal SMA Life Skills Kesuma Bangsa</h5>
+                            </div>
+                            <div class="experience-icon">
+                                <i class="fas fa-futbol"></i>
+                            </div>
+                        </div>
+                        <p class="experience-description">
+                            Bertanggung jawab melatih tim futsal ekstrakurikuler sekolah dengan fokus pada pengembangan teknik fundamental, strategi permainan, dan pembentukan karakter atlet melalui disiplin dan kerja sama tim.
+                        </p>
+                        <ul class="experience-achievements">
+                            <li><i class="fas fa-check-circle me-2"></i>Melatih atlet muda di ekstrakurikuler futsal</li>
+                            <li><i class="fas fa-check-circle me-2"></i>Pengembangan program latihan terstruktur</li>
+                            <li><i class="fas fa-check-circle me-2"></i>Pembentukan karakter dan mental atlet</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="timeline-year">2024 - Sekarang</span>
+                    <div class="experience-card">
+                        <div class="experience-header">
+                            <div>
+                                <h4 class="experience-title">Mahasiswa Aktif</h4>
+                                <h5 class="experience-company">S1 Pendidikan Jasmani FKIP Universitas Lampung</h5>
+                            </div>
+                            <div class="experience-icon">
+                                <i class="fas fa-calendar-alt"></i>
+                            </div>
+                        </div>
+                        <p class="experience-description">
+                            Aktif dalam kegiatan akademik dan organisasi kemahasiswaan, mengembangkan kompetensi di bidang pendidikan jasmani, olahraga, dan kesehatan dengan pendekatan teoritis dan praktis.
+                        </p>
+                        <ul class="experience-achievements">
+                            <li><i class="fas fa-check-circle me-2"></i>Pembelajaran pendidikan jasmani dan olahraga</li>
+                            <li><i class="fas fa-check-circle me-2"></i>Partisipasi dalam kegiatan kemahasiswaan</li>
+                            <li><i class="fas fa-check-circle me-2"></i>Pengembangan kompetensi kepelatihan</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="section-padding bg-gradient-primary">
+    <div class="container">
+        <div class="row justify-content-center mb-5">
+            <div class="col-lg-8 text-center" data-aos="fade-up">
+                <span class="section-subtitle text-white-50">Mari Terhubung</span>
+                <h2 class="section-title text-white">Hubungi Saya</h2>
+                <div class="section-divider bg-white"></div>
+                <p class="text-white-50 mt-4">
+                    Tertarik untuk berkolaborasi atau ingin berdiskusi tentang olahraga dan kesehatan? Jangan ragu untuk menghubungi saya!
+                </p>
+            </div>
+        </div>
+        <div class="row g-4">
+            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                <a href="mailto:shaktiseya@gmail.com" class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h5 class="contact-title">Email</h5>
+                    <p class="contact-info">shaktiseya@gmail.com</p>
+                </a>
+            </div>
+            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                <a href="tel:+6289523194910" class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h5 class="contact-title">Telepon</h5>
+                    <p class="contact-info">0895-2319-4910</p>
+                </a>
+            </div>
+            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                <a href="https://www.instagram.com/shaktifany_?igsh=bWFiejBkMG1mYWty" target="_blank" class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <h5 class="contact-title">Instagram</h5>
+                    <p class="contact-info">@shaktifany_</p>
+                </a>
+            </div>
+            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                <a href="https://www.tiktok.com/@shaktifany_" target="_blank" class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fab fa-tiktok"></i>
+                    </div>
+                    <h5 class="contact-title">TikTok</h5>
+                    <p class="contact-info">@shaktifany_</p>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
